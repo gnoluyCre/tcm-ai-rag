@@ -1,0 +1,14 @@
+# RAG核心框架
+llama-index-core~=0.14.8
+
+# 阿里云通义千问大模型集成
+llama-index-llms-dashscope~=0.5.1
+
+# 阿里云文本嵌入模型集成
+llama-index-embeddings-dashscope~=0.4.1
+
+# 阿里云官方SDK
+dashscope~=1.22.2
+
+# 文件读取支持（SimpleDirectoryReader需要）
+llama-index-readers-file~=0.5.4
